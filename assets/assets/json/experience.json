@@ -1,7 +1,7 @@
 {
     "experience": [
         {
-            "company": "RKSV Securities India Private Limited",
+            "company": "Upstox",
             "companyUrl": "https://www.upstox.com/",
             "location": "Mumbai, Maharashtra, India",
             "duration": "May 2024 - Present",
@@ -15,7 +15,7 @@
             "isVisible": true
         },
         {
-            "company": "Paytm Payments Bank Limited",
+            "company": "Paytm Payments Bank",
             "companyUrl": "https://www.paytmbank.com/",
             "location": "Noida, Uttar Pradesh, India",
             "duration": "August 2023 - May 2024",
@@ -28,7 +28,7 @@
             "isVisible": true
         },
         {
-            "company": "Marketwolf Securities",
+            "company": "MarketWolf",
             "companyUrl": "https://marketwolf.com",
             "location": "Mumbai, Maharashtra, India",
             "duration": "July 2021 - March 2023",
@@ -60,7 +60,7 @@
         },
         {
             "company": "Inspeero Technologies",
-            "companyUrl": "https://www.inspeero.com/",
+            "companyUrl": "",
             "location": "Mumbai, Maharashtra, India",
             "duration": "June 2018 - November 2019",
             "position": "iOS Developer",

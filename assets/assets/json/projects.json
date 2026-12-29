@@ -3,19 +3,47 @@
         {
             "title": "Upstox",
             "primaryColor": "#542087",
-            "subtitle": "Upstox is an all-in-one investing platform for Stocks, Mutual Funds, IPOs, Futures and Options, trusted by millions of Indian investors.",
+            "subtitle": "An investing app for stocks, mutual funds, IPOs, futures and options.",
             "category": "Finance",
             "platform": "Android / iOS / Web",
+            "myPart": {
+                "role": "Senior iOS Developer",
+                "company": "Upstox",
+                "period": "May 2024 - Present",
+                "built": [
+                    "Led the move of Order Entry from UIKit to SwiftUI, one step at a time, and redesigned how it manages its state.",
+                    "Built the tick-by-tick market data pipeline with WebSockets and Swift Concurrency, which also shows more of the order book.",
+                    "Split the old monolithic iOS targets into modules with Swift Package Manager.",
+                    "Linked the design tokens in Figma to the SwiftUI components with Code Connect."
+                ],
+                "results": [
+                    {
+                        "value": "40%",
+                        "label": "better rendering performance in Order Entry"
+                    },
+                    {
+                        "value": "45%",
+                        "label": "lower order-book latency at peak volatility"
+                    },
+                    {
+                        "value": "20%",
+                        "label": "shorter clean builds"
+                    },
+                    {
+                        "value": "30%",
+                        "label": "faster delivery of interface components"
+                    }
+                ]
+            },
             "image": "assets/images/projects/upstox/upstox_logo.webp",
             "coverUrl": "assets/images/projects/upstox/upstox-banner.jpg",
-            "portfolioDescription": "Upstox is an all-in-one investment and trading platform that makes investing in Stocks, Mutual Funds, IPOs, Futures, and Options fast, easy, and secure:\na. Invest in Stocks, Mutual Funds, IPOs, Futures & Options with an intuitive user interface.\nb. Real-time market data streaming, interactive charting tools, and fast order placement.\nc. Secure, reliable financial transactions and portfolio tracking for millions of investors.",
+            "portfolioDescription": "Upstox is an Indian investing app with more than 20 million users. It streams live market prices, draws interactive charts, places orders and keeps track of a portfolio.",
             "projectAssets": [
                 "assets/images/projects/upstox/upstox2.webp",
                 "assets/images/projects/upstox/upstox1.webp"
-                
             ],
             "isVisible": true,
-            "isRecent": true,
+            "isFeatured": true,
             "isPublic": false,
             "isOnAppStore": true,
             "technologyUsed": "Swift, SwiftUI, Combine, WebSockets, SPM",
@@ -24,19 +52,19 @@
         {
             "title": "FOX One",
             "primaryColor": "#000000",
-            "subtitle": "FOX One is the streaming home for FOX sports, news and entertainment — live and on demand.",
+            "subtitle": "The streaming home of FOX sports, news and entertainment, live and on demand.",
             "category": "Entertainment",
             "platform": "iOS / tvOS / Android / Web / Roku",
             "image": "assets/images/projects/foxone/fox-one-banner.jpg",
-            "coverUrl": "assets/images/projects/foxone/cover.png",
-            "portfolioDescription": "FOX One brings every FOX channel together in a single streaming app, pairing live television with a full on-demand catalogue:\na. Stream FOX Sports, FOX News, FOX Weather, FS1, FS2, FOX Business and local FOX stations live.\nb. Built for iOS and tvOS from a shared design-token system, keeping typography, colour and iconography consistent across every screen size.\nc. Personalised discovery, real-time live-event tracking and a seamless sign-in flow for both TV-provider and direct subscribers.",
+            "coverUrl": "assets/images/projects/foxone/cover.webp",
+            "portfolioDescription": "FOX One brings every FOX channel together in one streaming app: FOX Sports, FOX News, FOX Weather, FS1, FS2, FOX Business and local FOX stations live, with a full catalogue on demand. Viewers sign in with their TV provider or subscribe directly.\nThe iOS and tvOS apps are built from one shared design-token system, which keeps typography, colour and icons consistent on every screen size.",
             "projectAssets": [
                 "assets/images/projects/foxone/foxone2.jpg",
                 "assets/images/projects/foxone/foxone1.jpg",
                 "assets/images/projects/foxone/foxone_worldcup.jpeg"
             ],
             "isVisible": true,
-            "isRecent": true,
+            "isFeatured": true,
             "isPublic": false,
             "isOnAppStore": true,
             "isOnPlayStore": false,
@@ -46,35 +74,86 @@
         {
             "title": "Paytm",
             "primaryColor": "#00B8F5",
-            "subtitle": "Paytm, India's #1 Payment App, is trusted by more than 45 Crore Indians. Paytm is a one-stop solution for all your payment needs.",
+            "subtitle": "A payment app for India: send money, scan and pay, and settle bills.",
             "category": "Finance",
             "platform": "Android / iOS / Web",
+            "myPart": {
+                "role": "Senior iOS Developer",
+                "company": "Paytm Payments Bank",
+                "period": "August 2023 - May 2024",
+                "built": [
+                    "Moved the UPI payments on iOS to the model with several partner banks (TPAP). Live payments went through 3 banks, and customers had no downtime during the switch.",
+                    "Shipped Wallet UPI and simplified UPI onboarding.",
+                    "Worked through the crash reports of the payments module and extended its unit tests."
+                ],
+                "results": [
+                    {
+                        "value": "10%",
+                        "label": "higher onboarding completion"
+                    },
+                    {
+                        "value": "20%",
+                        "label": "more partner banks and wallets"
+                    },
+                    {
+                        "value": "99.2%",
+                        "label": "of users without a crash, up from 98.7%"
+                    }
+                ]
+            },
             "image": "assets/images/projects/paytm/paytm_logo.webp",
             "coverUrl": "assets/images/projects/paytm/paytm_cover.jpeg",
-            "portfolioDescription": "Paytm is a one-stop solution for all your payment needs:\nSend money to your friends and family using mobile number via Paytm UPI, including those who are not on Paytm.\nScan any QR code and make payments at grocery stores, petrol pumps, restaurants etc.\nRecharge your mobile and pay your utility bills (electricity, gas, water, broadband etc.) easily.",
+            "portfolioDescription": "With Paytm, people in India send money to friends and family over UPI, pay in shops by scanning a QR code, recharge their phones and pay their utility bills.",
             "projectAssets": [
-                "assets/images/projects/paytm/paytm_banner.png",
+                "assets/images/projects/paytm/paytm_banner.webp",
                 "assets/images/projects/paytm/paytm_design.webp"
             ],
             "isVisible": true,
-            "isRecent": true,
+            "isFeatured": true,
             "isPublic": false,
             "isOnAppStore": true,
             "technologyUsed": "Swift",
             "appStoreUrl": "https://apps.apple.com/in/app/id473941634"
         },
         {
+            "title": "Picostone",
+            "primaryColor": "#050E1F",
+            "subtitle": "Home automation that controls several devices with a single tap.",
+            "category": "Lifestyle",
+            "platform": "Android / iOS",
+            "image": "assets/images/projects/picostone/picostone_cover.webp",
+            "coverUrl": "assets/images/projects/picostone/picostone_cover.webp",
+            "portfolioDescription": "Picostone is a home automation brand in India, started in 2016 and now in more than 3,600 homes. The app switches several devices at once, dims the lights for a film and runs whole scenes on a schedule. Leaving in a rush takes one tap on “Goodbye”.",
+            "projectAssets": [
+                "assets/images/projects/picostone/picostone_image.jpeg",
+                "assets/images/projects/picostone/picostone1.jpg",
+                "assets/images/projects/picostone/picostone2.jpg",
+                "assets/images/projects/picostone/picostone3.jpg"
+            ],
+            "isVisible": true,
+            "isFeatured": true,
+            "isPublic": false,
+            "isOnAppStore": true,
+            "technologyUsed": "Swift",
+            "appStoreUrl": "https://itunes.apple.com/us/app/picostone-butler/id1150821814?mt=8"
+        },
+        {
             "title": "Paytm Payments Bank",
             "primaryColor": "#012A72",
-            "subtitle": "Paytm Payments Bank: India's Most Sincere Bank* is the epitome of trust in digital banking, empowering Indians embracing the digital revolution.",
+            "subtitle": "A bank account in an app, with automatic payments and deposits.",
             "category": "Banking",
             "platform": "Android / iOS",
+            "myPart": {
+                "role": "Senior iOS Developer",
+                "company": "Paytm Payments Bank",
+                "period": "August 2023 - May 2024"
+            },
             "image": "assets/images/projects/paytm/ppbl_logo.png",
-            "coverUrl": "assets/images/projects/paytm/ppbl_cover.png",
-            "portfolioDescription": "Paytm Payments Bank : India's Most Sincere Bank* is the epitome of trust in digital banking, empowering Indians embracing the digital revolution:\na. Paytm Payments Bank is trusted by over 30 Crore Indians who live the digital life\nb. Enjoy a seamless and digital account opening process with no minimum balance requirements\nc. Schedule automatic payments for your EMI's and live a reminder free life*\nd. Simply slide to Create automatic fixed deposits on excess balance at the end of day\ne. Enjoy attractive offers on the free virtual Visa debit card\n* Paytm Payments Bank Ltd. (PPBL) won the Shrestha Puraskar at Digital Payments Ustav by the Digidhan Mission, Ministry of Electronics and Information Technology (MeitY) in February 2023.\nNo longer in the App Store.",
+            "coverUrl": "assets/images/projects/paytm/ppbl_cover.webp",
+            "portfolioDescription": "Paytm Payments Bank opens an account online and without a minimum balance. The app pays instalments automatically, turns excess balance into fixed deposits at the end of the day and comes with a virtual Visa debit card.\nNo longer in the App Store.",
             "projectAssets": [],
             "isVisible": true,
-            "isRecent": true,
+            "isFeatured": false,
             "isPublic": false,
             "isOnAppStore": false,
             "technologyUsed": "Swift",
@@ -83,56 +162,85 @@
         {
             "title": "Koo",
             "primaryColor": "#383838",
-            "subtitle": "Koo is the 2nd largest multi-lingual microblogging platform available to the world.",
-            "category": "MicroBlogging",
+            "subtitle": "Microblogging in many languages.",
+            "category": "Microblogging",
             "platform": "Android / iOS / Web",
+            "myPart": {
+                "role": "Senior iOS Developer",
+                "company": "Koo",
+                "period": "March 2023 - June 2023",
+                "built": [
+                    "Led the rebuild of the existing app in SwiftUI, for better performance and a better experience.",
+                    "Gave it a modular architecture with Swift Package Manager."
+                ]
+            },
             "image": "assets/images/projects/koo/koo_cover.jpeg",
             "coverUrl": "assets/images/projects/koo/koo_cover.jpeg",
-            "portfolioDescription": "Koo is the 2nd largest multi-lingual microblogging platform available to the world. An innovator of language-based micro-blogging.\nNo longer in the App Store.",
+            "portfolioDescription": "Koo is a microblogging platform built around language: people read and post in their own.\nNo longer in the App Store.",
             "projectAssets": [
                 "assets/images/projects/koo/koo1.png"
             ],
             "isVisible": true,
-            "isRecent": true,
+            "isFeatured": false,
             "isPublic": false,
             "isOnAppStore": false,
-            "technologyUsed": "Swift",
+            "technologyUsed": "Swift, SwiftUI, SPM",
             "appStoreUrl": "https://apps.apple.com/us/app/id1515425674"
         },
         {
             "title": "MarketWolf",
             "primaryColor": "#5a4ae4",
-            "subtitle": "MarketWolf is a trading platform that makes your trading experience easier and faster.",
+            "subtitle": "A trading app for stocks and options.",
             "category": "Fintech",
             "platform": "Android / iOS / Web",
+            "myPart": {
+                "role": "Senior iOS Developer",
+                "company": "MarketWolf",
+                "period": "July 2021 - March 2023",
+                "built": [
+                    "Built its SwiftUI and Combine features from the ground up.",
+                    "Built the pipeline that streams option chains and order books over WebSockets and REST.",
+                    "Developed custom charts for it."
+                ]
+            },
             "image": "assets/images/projects/marketwolf/marketWolf_cover.jpg",
             "coverUrl": "assets/images/projects/marketwolf/marketWolf_cover.jpg",
-            "portfolioDescription": "MarketWolf is an immersive and engaging trading platform that provides you with a unique opportunity towards financial profitability with an exciting, easy and fast trading experience.",
+            "portfolioDescription": "MarketWolf is an Indian app for trading stocks and options, with more than 10 million users. It aims to make trading fast, easy and engaging.",
             "projectAssets": [
                 "assets/images/projects/marketwolf/marketWolf1.png",
                 "assets/images/projects/marketwolf/marketWolf2.png"
             ],
             "isVisible": true,
-            "isRecent": true,
+            "isFeatured": false,
             "isPublic": false,
             "isOnAppStore": true,
-            "technologyUsed": "Swift",
+            "technologyUsed": "Swift, SwiftUI, Combine, WebSockets",
             "appStoreUrl": "https://apps.apple.com/in/app/marketwolf-stocks-options/id6744140112"
         },
         {
             "title": "V.A.M.S",
             "primaryColor": "#f58357",
-            "subtitle": "MarketWolf is a trading platform that makes your trading experience easier and faster.",
+            "subtitle": "Visitor management for offices, without queues or paper forms.",
             "category": "Utilities",
             "platform": "Android / iOS / Web",
-            "image": "assets/images/projects/vams/vams_cover.png",
-            "coverUrl": "assets/images/projects/vams/vams_cover.png",
-            "portfolioDescription": "Help your visitors have a safe, secure and no-touch experience, while visiting your business premises. No filling in forms on tablets. No queues. No over-crowding. No entering with a running fever. No entering without wearing a mask. Follow all social distancing norms, while focusing on your business to run smoothly, without any hassles. Let SafeGuard help you with appointments and walk-in visitor requests.",
+            "myPart": {
+                "role": "Senior iOS Developer",
+                "company": "e-Stone Information Technology",
+                "period": "December 2019 - June 2021",
+                "built": [
+                    "Led the iOS development and was responsible for the App Store releases, in several countries.",
+                    "Protected the app with Apple's DeviceCheck, which verifies the device it runs on.",
+                    "Added rich push notifications and deep links."
+                ]
+            },
+            "image": "assets/images/projects/vams/vams_cover.webp",
+            "coverUrl": "assets/images/projects/vams/vams_cover.webp",
+            "portfolioDescription": "V.A.M.S takes care of the visitors to a business: appointments, walk-ins, and entry without queues or forms to fill in on a shared tablet. It can also ask for a mask and a temperature check at the door.",
             "projectAssets": [
                 "assets/images/projects/vams/vams1.png"
             ],
             "isVisible": true,
-            "isRecent": false,
+            "isFeatured": false,
             "isPublic": false,
             "isOnAppStore": true,
             "technologyUsed": "Swift",
@@ -141,42 +249,26 @@
         {
             "title": "Unsyned",
             "primaryColor": "#000000",
-            "subtitle": "Unsyned is an application that hosts free music contests for up-and-coming artists. Submit your music and compete for a chance to win prizes and gain exposure..",
+            "subtitle": "Free music contests for up-and-coming artists.",
             "category": "Music",
             "platform": "Android / iOS / Web",
+            "myPart": {
+                "role": "iOS Developer",
+                "company": "Inspeero Technologies",
+                "period": "June 2019 - November 2019"
+            },
             "image": "assets/images/projects/unsyned/unsyned_cover.png",
             "coverUrl": "assets/images/projects/unsyned/unsyned_cover.png",
-            "portfolioDescription": "With Unsyned, you can submit your songs to music contests to reach new listeners. Compete with other artists and win prizes for having one of the top upvoted songs in a contest.\nNo longer in the App Store.",
+            "portfolioDescription": "Artists submit their songs to a contest on Unsyned to reach new listeners. The listeners vote, and the top songs win prizes.\nNo longer in the App Store.",
             "projectAssets": [
                 "assets/images/projects/unsyned/unsyned1.png"
             ],
             "isVisible": true,
-            "isRecent": false,
+            "isFeatured": false,
             "isPublic": false,
             "isOnAppStore": false,
             "technologyUsed": "Swift",
             "appStoreUrl": "https://apps.apple.com/us/app/unsyned/id1499820920"
-        },
-        {
-            "title": "Picostone",
-            "primaryColor": "#050E1F",
-            "subtitle": "The Picostone app lets you control multiple devices with one single tap. Left your home in a rush? Just tap 'Goodbye' on the Picostone app.",
-            "category": "Lifestyle",
-            "platform": "Android / iOS",
-            "image": "assets/images/projects/picostone/picostone_image.jpeg",
-            "coverUrl": "assets/images/projects/picostone/picostone_cover.png",
-            "portfolioDescription": "Wondering what theater dimming, scheduling scenes, centralized and decentralized automation is? We've got you covered. Picostone is the fastest growing Home Automation brand in India with a keen eye for perfection in products and quality of the service offered. We help people live in a comfortable, sustainable and robust tech-enabled house with easy and practical automations. Our cutting edge tech products adapt to your needs, giving you control and convenience at your fingertips. We are part of 'Make in India' and we take pride in that. Started off as a dream in 2016, now in 3600+ homes - making our users #LiveEffortlessly.",
-            "projectAssets": [
-                "assets/images/projects/picostone/picostone1.jpg",
-                "assets/images/projects/picostone/picostone2.jpg",
-                "assets/images/projects/picostone/picostone3.jpg"
-            ],
-            "isVisible": true,
-            "isRecent": false,
-            "isPublic": false,
-            "isOnAppStore": true,
-            "technologyUsed": "Swift",
-            "appStoreUrl": "https://itunes.apple.com/us/app/picostone-butler/id1150821814?mt=8"
         }
     ]
 }
