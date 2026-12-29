@@ -4,12 +4,11 @@
             "projectName": "Cryptosa",
             "isPublic": false,
             "isOnPlayStore": false,
-            "isOnAppStore": true,
+            "isOnAppStore": false,
             "isWeb": false,
             "technologyUsed": "Android / iOS",
             "projectDescription": "Cryptosa is a trading platform that makes your trading experience easier and faster.",
-            "appStoreUrl": "https://appadvice.com/app/cryptosa/1465892984",
-            "isLive": true,
+            "isLive": false,
             "isVisible": true
         },
         {
@@ -20,8 +19,7 @@
             "isWeb": false,
             "technologyUsed": "iOS",
             "projectDescription": "MaculaScan™ is a digital indicator that can scan the macula visual field and provide information on early symptoms of macular disorder.",
-            "appStoreUrl": "https://appadvice.com/app/maculascan/1470077508",
-            "isLive": true,
+            "isLive": false,
             "isVisible": true
         },
         {

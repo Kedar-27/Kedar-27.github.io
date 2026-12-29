@@ -37,12 +37,12 @@
   <title>Kedar Sukerkar - iOS Developer Portfolio</title>
   <link rel="manifest" href="manifest.json">
 
-  <!-- Performance: start downloading the largest first-paint dependencies as
-       soon as the HTML parser sees this — in parallel with the rest of head
-       and the bootstrap script — instead of waiting for flutter.js to request
-       them. Saves ~300-800ms on cold loads (canvaskit.wasm is ~7 MB). -->
+  <!-- Performance: start downloading the app as soon as the HTML parser sees
+       this, in parallel with the rest of head and the bootstrap script, instead
+       of waiting for flutter.js to request it. Don't preload
+       canvaskit/canvaskit.wasm as well: a release build loads CanvasKit from
+       www.gstatic.com, so visitors would download 7 MB they never use. -->
   <link rel="preload" href="main.dart.js" as="script">
-  <link rel="preload" href="canvaskit/canvaskit.wasm" as="fetch" type="application/wasm" crossorigin>
 
   <!-- Single Page Apps for GitHub Pages - MIT License
        https://github.com/rafgraph/spa-github-pages

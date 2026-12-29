@@ -21,7 +21,7 @@
             "duration": "August 2023 - May 2024",
             "position": "Senior iOS Developer",
             "roles": [
-                "Engineered and developed Payment application with over 300 million+ users.",
+                "Engineered and developed Payment application with more than 300 million users.",
                 "Optimised UPI Onboarding process for new users.",
                 "Improved code-quality using unit testing."
             ],
@@ -34,7 +34,7 @@
             "duration": "July 2021 - March 2023",
             "position": "Senior iOS Developer",
             "roles": [
-                "Engineered and developed Stocks trading application with over 10 million+ users.",
+                "Engineered and developed Stocks trading application with more than 10 million users.",
                 "Developed a customized and efficient solution for Charts.",
                 "Implemented new modules in SwiftUI, Combine Framework and improved Multithreading performance.",
                 "Improved code-quality using unit testing.",
@@ -46,13 +46,13 @@
             "company": "e-Stone Information Technology",
             "companyUrl": "https://e-stonetech.com/",
             "location": "Mumbai, Maharashtra, India",
-            "duration": "Decemeber 2019 - June 2021",
+            "duration": "December 2019 - June 2021",
             "position": "Senior iOS Developer",
             "roles": [
-                "Performed in a Lead developer role on an E-Commerce Aggregator and Security and Community Management application.",
+                "Lead developer on an e-commerce aggregator and Security and Community Management application.",
                 "Managed security check using Apple's DeviceCheck Api.",
                 "Improved user interaction with Rich Push Notifications, Share Extension and DeepLinking.",
-                "Successfully deployed B2B application with over 100+ companies and 8+ countries.",
+                "Successfully deployed B2B application with more than 100 companies and 8+ countries.",
                 "Worked on Agile Development using JIRA.",
                 "Created custom solution to deploy iOS builds via sites created by jenkins jobs for adhoc signed builds and app store release."
             ],
